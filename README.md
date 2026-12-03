@@ -5,14 +5,14 @@
 <p align="center">
   <img src="docs/oasis_stream.gif" width="100%" alt="Images of one object arrive one at a time in four colour bands (g, r, i, z) at irregular times; each new image sends attention links back to the same spot in the earlier images.">
 </p>
-<p align="center"><sub>Images arrive one at a time, one colour band each, at irregular times; OASIS attends from each new image back to the earlier ones and updates its prediction. Simulated survey images.
+<p align="center"><sub>Images arrive one at a time, one colour band each, at irregular times; the transformer attends from each new image back to the earlier ones and updates its prediction. Simulated survey images.
 <a href="https://deltasata.github.io/oasis/">Interactive explorer ↗</a></sub></p>
 
 **In short:** deep-learning models that classify a stream of images while it arrives: every new
 frame (any of four colour bands, at irregular times) updates the prediction. Seven transformer
 designs are compared on the same data: factorized vs joint space-time attention, windowed and
-pyramid variants and a Perceiver-style readout, with Time2Vec time embeddings and causal masking,
-evaluated at the real 8.5% positive rate. Application: finding rare gravitationally lensed
+pyramid variants and a Perceiver-style readout, with Time2Vec time embeddings and causal masking.
+Application: finding rare gravitationally lensed
 supernovae in the Rubin/LSST survey.
 
 Code for:
